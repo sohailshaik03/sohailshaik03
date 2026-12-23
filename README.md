@@ -4,7 +4,7 @@ Bioinformatics graduate working on machine learning for cancer multi-omics data,
 
 - MSc Bioinformatics (Distinction), University of West London
 - BSc Genetics
-- Data analyst, June 2025 to February 2026 (SQL, Power BI, Python, R)
+- Future Connect Training & Recruitment Ltd — Data Analysis course, September 2025 to February 2026 (training; not employment)
 
 Portfolio: [sohail-shaik-bioinformatics.vercel.app](https://sohail-shaik-bioinformatics.vercel.app)
 
